@@ -19,7 +19,7 @@ export default function LoginPage() {
         className="bg-[#06C755] text-white px-5 py-2 rounded-full disabled:opacity-50"
         type="button"
         disabled={status !== "loggedOut"}
-        onClick={() => login("/profile")}
+        onClick={login}
       >
         Log in with LINE
       </button>

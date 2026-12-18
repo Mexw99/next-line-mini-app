@@ -112,8 +112,8 @@ export function useLineSession({
     };
   }, [attempt, liffId, loadLiff]);
 
-  const login = useCallback((redirectPath = "/profile") => {
-    const redirectUri = new URL(redirectPath, window.location.origin).href;
+  const login = useCallback(() => {
+    const redirectUri = window.location.href;
     liffRef.current?.login({ redirectUri });
   }, []);
 
